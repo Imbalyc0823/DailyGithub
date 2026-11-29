@@ -97,9 +97,10 @@ function build(period) {
     ""
   ];
 
-  if (!isWeekly && day.note) {
-    lines.push("> **编者按 · 今日观察**");
-    lines.push("> " + day.note);
+  var note = isWeekly ? (set.note || "") : (day.note || "");
+  if (note) {
+    lines.push("> **编者按 · " + (isWeekly ? "本周观察" : "今日观察") + "**");
+    lines.push("> " + note);
     lines.push("");
   }
 

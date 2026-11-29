@@ -122,6 +122,8 @@ if (cache.boards.weekly_zh) {
     zh: build(cache.boards.weekly_zh.list),
     global: build(cache.boards.weekly_global.list)
   };
+  /* 周报编者按（可选）：copy 文件里的 _noteWeekly */
+  if (COPY._noteWeekly) dayData.weekly.note = COPY._noteWeekly;
 }
 
 var head = [

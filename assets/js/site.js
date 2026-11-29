@@ -199,10 +199,17 @@
 
     var noteWrap = $("#hero-note");
     if (noteWrap) {
-      var note = weekly ? "" : (day.note || "");
+      var note = weekly ? ((set && set.note) || "") : (day.note || "");
       $("#hero-note-text").textContent = note;
       $("#hero-note-k").textContent = weekly ? "本周观察" : "今日观察";
       noteWrap.hidden = !note;
+    }
+
+    var sub = $("#hero-sub");
+    if (sub) {
+      sub.textContent = weekly
+        ? "每周日同一时刻，把 GitHub 趋势榜上的中文项目与全球项目各扫一遍：这里是过去七天新增星标的汇总，不是某一天的切片。同样读 README、记涨势，配图取自仓库并转存为本地 jpg，所有条目保留原始仓库链接。"
+        : "每天同一时刻，把 GitHub 趋势榜上的中文项目与全球项目各扫一遍：看它们的简介、读一段 README，记下这段时间涨了多少星。所有条目都保留原始仓库链接，配图取自 README 并转存为本地 jpg，方便你回去看完整代码。";
     }
 
     var zh = set.zh.filter(matches);
