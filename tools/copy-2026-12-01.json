@@ -1,0 +1,151 @@
+{
+ "_note": "十二月第一天，两条榜一起踩了油门。中文榜从 20 条回到 21 条——1c7/chinese-independent-developer 重新进榜第 8，合计 543 → 661（+118，+21.7%），单条均值从 27.2 抬到 31.5。全球榜则是连续第八天十六个位次一动没动，但总量 8,114 → 10,132（+2,018，+24.9%），十六个里十五个加速，唯一掉头的恰好是前两天的逆势英雄 app-store-compliance：+715 → +538，一天少了 177。领涨的仍是一整排 agent skill——minimind +353 → +681 几乎翻倍，stitch-skills +332 → +571，autoclip +557 → +741，Claude-BugHunter +1,221 → +1,516 创下多日新高。中文侧则有两个日历在推：HelloGitHub 28 号发刊、今天第三天仍有 +222（昨 +188），ruanyf/weekly 周五发刊、今天第四天反而从 +53 涨到 +80。位次可以八天不动，速度不会——十二月的第一天，速度先动了。",
+ "aoaostar/legado": {
+  "tag": "书源合集",
+  "intro": "「阅读」App 的书源、订阅源、主题与排版配置合集，八千一百星。README 只有标题和一句警告：Git 仓库不支持一键导入，得去 legado.aoaostar.com 逐条添加。今天 +47，比昨天的 +42 又多了 5，在这份以「慢」著称的中文榜里排到第三。"
+ },
+ "higress-group/higress": {
+  "tag": "AI 网关",
+  "intro": "基于 Istio 与 Envoy 的云原生 API 网关，插件用 Go/Rust/JS 写成 Wasm 热加载，带在线 Demo 控制台与 MCP Server 快速上手。README 第一行是六个链接拼成的导航条：官网、文档、博客、路线图、MCP 快速上手、开发者指南。今日 +13——昨天只有 +3，一天翻了四倍多，是中文榜加速度最大的一个。"
+ },
+ "ruanyf/weekly": {
+  "tag": "科技周刊",
+  "intro": "科技爱好者周刊，每周五发布，十万九千星，README 只有一句「欢迎投稿，请提交 issue」。今天是周二，本期发刊已四天，按常理该凉了，它却从 +53 涨到 +80。一份写了七年、从没断更的周刊，曲线的脾气就是这样：发刊当天不算高点，读者是攒到周中才陆续点进来的。"
+ },
+ "krahets/hello-algo": {
+  "tag": "算法教程",
+  "intro": "《Hello 算法》：动画图解加一键运行的数据结构与算法教程，简中、繁中、英、日四语并行，代码覆盖 Python、Java、C++、C、C#、JS、Go、Swift、Rust、Ruby、Kotlin、TS、Dart 十三种语言。十三万二千星，今日 +40，比昨天多 16——在这个榜上，它属于「不动声色地涨」。"
+ },
+ "sngyai/Sequoia-X": {
+  "tag": "A 股选股",
+  "intro": "A 股量化选股系统，README 标题叫「王者回归」，V2 版按现代 Python 工程规范从零重构：OOP 架构、向量化计算、增量更新。行情走 baostock 拉后复权日 K（免费、不用注册、不限流），存本地 SQLite 彻底绕开东财反爬，收盘后扫形态推飞书群。今日 +14，比昨天少 2，两天里最稳的那一个。"
+ },
+ "521xueweihan/HelloGitHub": {
+  "tag": "开源月刊",
+  "intro": "每月 28 号发刊的开源月刊，挑入门级项目、开源书、实战与企业级工程，官网和公众号两条阅读路径。今天是 12 月 1 号，本期发出第三天，+222 比昨天的 +188 还高，仍是中文榜单条最高。十九万二千星，照这个速度月中就会摸到 20 万。"
+ },
+ "wanglin2/mind-map": {
+  "tag": "思维导图",
+  "intro": "SimpleMindMap（思绪思维导图），一个纯前端思维导图库。README 开门见山交代了自己的两面：仓库里是开源的 JavaScript 库，而配套的客户端软件是闭源的——想白嫖库可以，想要成品软件得另说。今日 +9，与昨天差 1。"
+ },
+ "1c7/chinese-independent-developer": {
+  "tag": "独立开发者",
+  "intro": "中国独立开发者项目列表，六万二千星。README 说明当前是主版面，只收录「打开即用」的产品，工具和论坛型网站要去子版面。入选门槛只有一条：必须是网站或 App，发 PR 或 Issue 即可。昨天它掉出了榜单，今天重新回到第 8 位，+9。"
+ },
+ "d2l-ai/d2l-zh": {
+  "tag": "深度学习教材",
+  "intro": "《动手学深度学习》中文版，第二版在 zh.D2L.ai，第一版仍可访问，八万二千星。README 把它想做的事说得很清楚：在同一本书里同时给出概念、背景、批判性思维、数学和工程技能，而不是把这几样拆到五本书里。中英文版被七十多个国家的五百多所大学用于教学，今日 +24，与昨天一字不差。"
+ },
+ "XIU2/CloudflareSpeedTest": {
+  "tag": "CDN 测速",
+  "intro": "Cloudflare 优选 IP 工具，IPv4 加 IPv6。README 的问题意识很直白：Cloudflare 公开了全部 IP 段，可对内地访客分配的地址往往延迟高、丢包多、速度慢，想在成千上万个 IP 里挑出适合自己的那个，靠手试会累死——于是有了这个软件。今日 +38，比昨天多 9，三万字星。"
+ },
+ "fanmingming/live": {
+  "tag": "直播源",
+  "intro": "可直连访问的电视与广播图标库，配套工具项目，永久免费、完整开源、持续补全台标，支持 IPv4/IPv6 双栈。今日 +12，与昨天差 1。这个仓库的 README 正文几乎全是图片和操作步骤，采集到的第一段正文只剩「使用方法」四个字——它属于那种不靠文字说话的仓库。"
+ },
+ "hiroi-sora/Umi-OCR": {
+  "tag": "离线 OCR",
+  "intro": "开源免费的离线 OCR 软件：截屏识别、批量导入图片、PDF 文档识别，能排除水印与页眉页脚，还能扫描与生成二维码，内置多国语言库。README 走的是纯安装路线，Scoop 命令和 .7z 自解压包两种装法。四万九千星，今日 +37，比昨天多 12。"
+ },
+ "zhayujie/CowAgent": {
+  "tag": "个人 Agent",
+  "intro": "开源的私人 AI 助手，也是可扩展的 Agent Harness：主动规划任务、调用工具与 skill 和 MCP、靠长期记忆与知识库慢慢认识你，并自我进化。多 agent、多模型、多渠道，一行命令装完。四万八千星，今日 +20，比昨天多 7。"
+ },
+ "rebase-network/who-is-hiring": {
+  "tag": "区块链招聘",
+  "intro": "Rebase 社区维护的招聘信息披露仓库，区块链行业为主也收其他行业，全部免费。流程很轻：开一个 issue 附上 JD，链接就会自动出现在列表里。一千九百星，今日 +2——全榜最低，但也说明这种「工具型仓库」本来就不指望靠星标活着。"
+ },
+ "jeecgboot/JeecgBoot": {
+  "tag": "低代码平台",
+  "intro": "免费开源的 AI 低代码平台，权限、多租户、工作流、报表、大屏、AI 知识库开箱即用。README 把新版本讲成「低代码 v2.0」：AI Skills 一句话生成完整系统——建表 SQL、前后端代码、菜单权限、BPM 流程、表单、报表、大屏全自动，生成即可运行。今日 +13，与昨天持平。"
+ },
+ "xushengfeng/eSearch": {
+  "tag": "截图工具",
+  "intro": "eSearch 是作者另一个项目 Information-portal 的 Electron 重写版，README 括号里写着「顺便加了亿些功能」——中文互联网的老梗。能力清单确实很长：截屏、离线 OCR、搜索翻译、以图搜图、贴图、录屏、万向滚动截屏、屏幕翻译，Windows/Linux/macOS 三平台。今日 +8，比昨天少 2。"
+ },
+ "pymumu/smartdns": {
+  "tag": "本地 DNS",
+  "intro": "本地 DNS 服务器，通过测速拿到最快的网站 IP，支持 DoT、DoH、DoQ 三种加密查询。今日 +6，比昨天多 3。这个仓库确实没有 README（HEAD 分支 404），能读到的只有仓库页那句话，属于「代码即文档」的老派项目。"
+ },
+ "jaywcjlove/linux-command": {
+  "tag": "命令速查",
+  "intro": "六百多个 Linux 命令的速查手册，作者做成网站方便查询，无广告、非盈利，内容来自网络与网友补充。README 后半段是一长串免责声明，以及作者自己开发的 macOS 应用列表。今日 +7——昨天还有 +13，一天掉了一半，是中文榜减速最多的之一。"
+ },
+ "JoeanAmier/TikTokDownloader": {
+  "tag": "抖音下载",
+  "intro": "抖音与 TikTok 的作品下载和数据采集工具。README 开头就指路 Cookie 获取教程，并说明可以 Fork 仓库后由 GitHub Actions 自动完成基于最新源码的构建与打包——把「自己编译」这件事托管给了平台。一万七千星，今日 +27，比昨天多 3。"
+ },
+ "xifangczy/cat-catch": {
+  "tag": "资源嗅探",
+  "intro": "猫抓（cat-catch），浏览器资源嗅探扩展，把当前页面上加载的音视频和图片筛出来列给你，需要什么挑什么。README 只有一句简介加一个 Chrome 应用商店链接，装完即用。两万三千星，今日 +27，比昨天多 5。"
+ },
+ "xfangfang/wiliwili": {
+  "tag": "第三方客户端",
+  "intro": "第三方 B 站客户端，跑在 PC 全平台、PSVita、PS4、Xbox 和 Nintendo Switch 上。README 强调体验接近官方 PC 客户端，触屏、鼠标、键盘、手柄四种操控都支持，页面覆盖搜索、番剧、动态、直播、播放、个人，深色浅色主题跟随系统。今日 +6——昨天 +13，腰斩。"
+ },
+ "elementalsouls/Claude-BugHunter": {
+  "tag": "红队技能包",
+  "intro": "给 Claude Code 的漏洞挖掘技能包：装一次之后它不再像聊天机器人，而按资深红队研究员的套路走——技术、链路模板、VRT 映射、平台 CVE 链，以及「别越界」的纪律。README 写的是 85 个 skill、16 条斜杠命令、681 份公开报告模式、24 类核心漏洞。今日 +1,516，比昨天多 295，全球榜首第四天，速度反而在加快。"
+ },
+ "obra/superpowers": {
+  "tag": "Agent 方法论",
+  "intro": "给编码 agent 的一整套软件开发方法论，建立在可组合的 skill 之上。它最有意思的设计在开头：agent 一看到你在搭东西，不许直接动手写代码，要先退一步问清楚你到底想做什么。三十三万星，全榜第一，今日 +911，比昨天多 85。"
+ },
+ "HKUDS/CLI-Anything": {
+  "tag": "CLI 桥接",
+  "intro": "目标是让所有软件都变成 agent 原生的 CLI：给每个软件包一层命令行，agent 就能像人一样操作它。配套 CLI-Hub 一条 pip 命令浏览、安装、管理社区做好的 CLI，提交 PR 后即时更新。六万八千星，今日 +723，比昨天多 101——连续第二天加速。"
+ },
+ "jingyaogong/minimind": {
+  "tag": "64M 小模型",
+  "intro": "两小时从零训出一个 64M 参数的小语言模型，全程可复现，配 ModelScope 在线体验与 B 站视频讲解。七万三千星，今日 +681——昨天 +353，一天翻了将近一倍，是十六个里涨幅最大的，也是终结了它连续三天减速的那一下。"
+ },
+ "cursor/plugins": {
+  "tag": "编辑器插件",
+  "intro": "Cursor 官方插件规范与官方插件合集：每个插件是仓库根目录下的独立目录，自带 .cursor-plugin/plugin.json 清单，覆盖主流开发工具、框架与 SaaS 产品。两万星，今日 +247，比昨天多 72。"
+ },
+ "firecrawl/firecrawl": {
+  "tag": "抓取基建",
+  "intro": "给 agent 用的知识基建：把 agent 接到 web 上，也接到它自家建的 Alexandria 资料库上。README 一句话就讲完了定位——让 agent 少猜、多查。二十一万三千星，今日 +794，比昨天多 139。"
+ },
+ "nginx/nginx": {
+  "tag": "Web 服务器",
+  "intro": "NGINX 官方开源仓库。README 先教你念名字——「engine x」或者「en-jin-eks」，然后一句话交代身份：全球最流行的 Web 服务器、高性能负载均衡、反向代理、API 网关与内容缓存。BSD 类二条款许可。今日 +143，比昨天多 49。"
+ },
+ "openvinotoolkit/openvino": {
+  "tag": "推理部署",
+  "intro": "Intel 主导的开源工具包，用来优化与部署深度学习模型推理，覆盖从边缘到云的多种硬件。README 很克制，只给了两份入口：一份 OpenVINO Cheat Sheet 速查表和一份 Key Features 清单。今日 +143，比昨天多 42，与 nginx 并列第七。"
+ },
+ "cathrynlavery/diagram-design": {
+  "tag": "图表技能",
+  "intro": "让 agent 画图的技能：输出一个自包含的 HTML 加 SVG 文件，配色跟着你的品牌走，支持 52 种图表。README 的口号很有态度——不要阴影，不要 Mermaid 那种「slop」。可挂在 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 等一圈工具上。今日 +683，比昨天多 153。"
+ },
+ "mvanhorn/last30days-skill": {
+  "tag": "话题研究",
+  "intro": "一个让 agent 去研究「最近 30 天大家到底在说什么」的技能：跨 Reddit、X、YouTube、HN、Polymarket 和 web 抓取，再合成一份有出处的总结。README 的定位句很锋利——由点赞、喜欢和真金白银打分，而不是编辑。今日 +763，比昨天多 211。"
+ },
+ "google-labs-code/stitch-skills": {
+  "tag": "设计技能",
+  "intro": "Google Stitch 的官方 agent skills 与插件集合，遵循 agentskills.io 开放标准，兼容 Codex、Antigravity、Gemini CLI、Claude Code、Cursor、OpenCode（后两者需手动安装）。一万五千星，今日 +571——昨天 +332，一天涨了七成，是十六个里加速度最大的。"
+ },
+ "mjmirza/app-store-compliance": {
+  "tag": "上架合规",
+  "intro": "App Store 与 Google Play 的上架合规手册加提交前自检：在被审核员拒之前自己先找出原因，并明说哪些能靠扫描证明、哪些必须人来判断，也不承诺一定过审。九千八百星，今日 +538——它是十六个里唯一减速的：昨天 +715，前天 +908，两天时间从逆势英雄变成掉头的那一个。"
+ },
+ "Tracer-Cloud/opensre": {
+  "tag": "CI/CD 可靠性",
+  "intro": "面向 CI/CD 的开源可靠性 agent，帮你在流水线出事之前或之后定位问题。README 的正文很短，被 badge 和安装细节占了大半，还有一段专门讲 Windows 本地安装。一万七千星，今日 +320，与昨天的 +309 几乎一样——全榜最平的一条线。"
+ },
+ "toeverything/AFFiNE": {
+  "tag": "知识工作台",
+  "intro": "AFFiNE 想做的是「写、画、规划一次完成」：隐私优先、本地优先、开源的 Notion 与 Miro 替代品，一个把文档、白板与数据库融合在一起的平台。八万一千星，今日 +535，比昨天多 77。"
+ },
+ "XiaoYouChR/Ghost-Downloader-3": {
+  "tag": "下载器",
+  "intro": "「下载器的集大成者」，从帮一位 B 站创作者管理资源起家，现在四个平台都有发行版，几乎覆盖所有下载协议，还长出了 Feature Packs 插件生态。有意思的是它 README 的第一段正文如今是代理服务的赞助广告，项目自述被挤到了后面。今日 +823，比昨天多 209。"
+ },
+ "zhouxiaoka/autoclip": {
+  "tag": "AI 剪辑",
+  "intro": "开源的 OpusClip 替代品：本地优先的 AI 切片，面向播客、访谈与游戏直播，自动重构画面、加字幕、封面和标题，内置 MCP 供 agent 调用。零订阅、MIT 许可，所有剪辑渲染都在你自己的机器上跑。一万九千星，今日 +741，比昨天多 184。"
+ }
+}
