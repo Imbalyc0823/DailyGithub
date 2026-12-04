@@ -59,6 +59,18 @@ def to_jpg(src_bytes, dst_path):
     return len(data), im.size, 72
 
 
+def is_flat(dst_path):
+    """近乎单色的图（渐变横幅、纯色占位、透明底黑图）当配图等于一块色块，判定为不可用。"""
+    try:
+        im = Image.open(dst_path).convert("L").resize((64, 64))
+        px = list(im.getdata())
+        mean = sum(px) / float(len(px))
+        var = sum((p - mean) ** 2 for p in px) / float(len(px))
+        return var ** 0.5 < 8.0
+    except Exception:
+        return False
+
+
 def main():
     date = sys.argv[1] if len(sys.argv) > 1 else None
     if not date:
@@ -97,6 +109,12 @@ def main():
         if min(w, h) < 150 or max(w, h) < 420 or max(w, h) / float(min(w, h)) > 4.5:
             os.remove(dst)
             print("  - %-40s 弃用 %dx%d" % (repo, w, h))
+            skipped += 1
+            continue
+        # 近乎单色的图（渐变横幅 / 透明底黑图）看不出内容，同样弃用
+        if is_flat(dst):
+            os.remove(dst)
+            print("  - %-40s 弃用 近乎单色 %dx%d" % (repo, w, h))
             skipped += 1
             continue
 
