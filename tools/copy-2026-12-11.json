@@ -1,0 +1,125 @@
+{
+  "_note": "今天最扎眼的一件事，是同一条仓库坐在两张榜的第一位：LangBot +832，是昨天 +265 的 3.1 倍，中文榜与全球榜同时第一，也是 30 个仓库里唯一的重合项。但把它摘出去看，中文榜其实在降温——19 条合计 1,510，减去 LangBot 的 832 只剩 678；昨天 20 条合计 1,005，减去它的 265 是 740，剩下的部分反而少了 62（-8.4%），条数也从 20 掉到 19。换手 8 掉 7 进，进来的全是老面孔：chinese-independent-blogs、LunaTranslator、Ehviewer、fscan、How-To-Ask、edgetunnel、CowAgent。全球榜连续第二天 12 条，总量却从 6,331 涨到 9,548（+50.8%），靠的是留榜的 7 条自己从 4,488 涨到 7,770（+73%），加上 5 张新面孔再补 1,778。千星线 4 条全在全球榜（hindsight +2,235、magnitude +1,741、ai-money-maker-handbook +1,184、locally-uncensored +1,102），中文榜连续第四天为零，最高就是 LangBot 的 832。位次和速度今天分得比往常更开：中文榜第 2 的 acg-faka 只有 +15，第 12 的 fscan 只有 +3；全球榜第 4 的 sf-skills 只有 +6，而第 12 的 locally-uncensored 有 +1,102。日历上也有一条干净的线——周五发刊的 ruanyf/weekly 把三个周五连成上升：12-04 的 +62、昨天的 +68、今天的 +85。",
+
+  "langbot-app/LangBot": {
+    "tag": "机器人平台",
+    "intro": "今天 +832，是昨日 +265 的 3.1 倍，同时坐在中文榜与全球榜的第一位——30 个仓库里唯一同时上榜的一条。README 开场是九个语言版本的索引（英、简繁、日、西、法、韩、俄、越），正文不铺垫，直接给三步上手：选一个聊天平台、选一个模型、发一条测试消息。能一次接上 Discord、Slack、Telegram、企微、飞书、钉钉、QQ、Matrix，再挂 Dify、n8n、Langflow、Coze 这些外部编排，是它这两年被中文团队反复 star 的原因；今天这条曲线更像一次集中爆发。"
+  },
+  "lizhipay/acg-faka": {
+    "tag": "发卡系统",
+    "intro": "PHP 8 写的个人自动发卡与店铺系统：卡密自动发货、插件化支付、分站、店铺对接、应用商店，装完就能卖虚拟商品。README 先摆标题再摆四语切换（简、英、繁、日），是典型的国内独立开发者项目结构。今天 +15，位次却从第 4 升到第 2——不是它涨得快，是别人涨得更慢：中文榜第 2 名今天只有 15 星。"
+  },
+  "halo-dev/halo": {
+    "tag": "建站工具",
+    "intro": "国产开源建站工具，个人博客、知识库、企业官网、在线商城走同一套后台，README 第一屏就甩一条 docker 命令让人三十秒起一个体验站。今天 +27，比昨天 +29 略降，位次守住第 3，是中文榜上少数连着多日不动的重资产项目。"
+  },
+  "521xueweihan/GitHub520": {
+    "tag": "网络工具",
+    "intro": "不用装任何东西，把一份 hosts 列表粘进系统，GitHub 的图就不再裂、页面就不再转圈。项目自己在 README 里承认「还处于测试阶段」，靠 issue 里用户回报的 IP 手工维护——一个用最土的办法解决最常见问题的仓库。今天 +18，昨天 +40，位次 6 → 4。"
+  },
+  "YunaiV/ruoyi-vue-pro": {
+    "tag": "后台框架",
+    "intro": "Spring Boot + MyBatis Plus + Vue & Element 的后台全家桶，RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付短信、商城 CRM ERP MES IM、大模型与 IoT 全塞进一个仓库。README 开头是一句狠话：「现在、未来都不会有商业版本，所有代码全部开源」。今天 +42，比昨天 +35 略涨，位次 5 不动。"
+  },
+  "ScottSloan/Bili23-Downloader": {
+    "tag": "视频下载",
+    "intro": "跨平台 B 站下载器，多线程加速、音视频分离、弹幕与元数据抓取、自定义命名与分类。README 把免责声明顶在最前面：仅限个人学习研究、不绕过付费墙、不批量抓取、风险自负。今天 +45，与昨天完全同值，位次 8 → 6；这类工具的今日增量常在页面上钉住不动，别拿它当涨跌信号。"
+  },
+  "timqian/chinese-independent-blogs": {
+    "tag": "博客聚合",
+    "intro": "一份仍在更新的中文独立博客列表，配套站点 indi.blog。README 开头不是功能清单而是一段立场：大家都搬去了公众号、知乎、小密圈，「但我还是更喜欢独立博客，因为有属于自己的域名，可以自由地排版，自由地说话」。今天回流进第 7，+19——靠的不是新功能。"
+  },
+  "AstrBotDevs/AstrBot": {
+    "tag": "IM Agent",
+    "intro": "一站式 Agent 聊天机器人平台，把主流 IM 全接进来，给个人、开发者、团队提供可扩展的对话基础设施；README 把它定位成「openclaw 的替代品」，还给了不想自己管服务器的人一条一键云部署方案。今天 +49，昨天 +69，位次从第 2 掉到第 8——中文榜前四今天全换了人。"
+  },
+  "HIllya51/LunaTranslator": {
+    "tag": "翻译工具",
+    "intro": "视觉小说翻译器，Galgame 玩家的刚需：抓文本、走翻译、嵌回游戏窗口。这个仓库根目录没有 README.md（正文在 .github/README.md，采集脚本按约定路径找会扑空），导读只能依据仓库描述与项目定位，属已知盲区。今天 +21 新进第 9，12-09 也上过一次榜，是反复回流的工具类项目。"
+  },
+  "ruanyf/weekly": {
+    "tag": "技术周刊",
+    "intro": "阮一峰的技术爱好者周刊，每周五发刊，README 只有一句话加一个投稿入口，全部内容在 issue 里。今天正好是发刊日，+85 把连续三个周五抬成一条干净的上升线：12-04 的 +62、昨天的 +68、今天的 +85。位次也从第 19 拉回第 10。"
+  },
+  "xiaojieonly/Ehviewer_CN_SXJ": {
+    "tag": "阅读客户端",
+    "intro": "Android 上的 E-Hentai 客户端，README 只留一句「用爱发电，快乐前行」和三个联系入口（X 账号、TG 群、TG 通知群），其余全靠 releases 分发。这类项目没有官网也不谈架构，star 曲线却常年陡峭。今天新进第 11，+69，是中文榜今日第三高的增量。"
+  },
+  "shadow1ng/fscan": {
+    "tag": "安全扫描",
+    "intro": "内网综合扫描器，一条命令跑完主机存活、端口、Web、数据库弱口令与漏洞插件。这版 README 重点写模块体系：`-list-plugins` 列出可用模块及其默认端口，`-m` 按模块默认端口扫，`-hf` 批量喂 IP，还能 `-rf id_rsa.pub` 直接往 Redis 写公钥。今天只有 +3 却排到第 12，是今天「位次与速度脱钩」最极端的一条。"
+  },
+  "ccfos/nightingale": {
+    "tag": "监控告警",
+    "intro": "开源自托管的告警平台，把告警规则、事件处理、通知路由放在一处，接 Prometheus、VictoriaMetrics、Elasticsearch、Loki、ClickHouse，发到 Slack、PagerDuty、Flashduty；这版 README 还写了内置 AI agent 与 MCP server。今天 +6，昨天 +7，位次 17 → 13，是典型的「沉默基础设施」：数字几乎不动，位次靠别人掉。"
+  },
+  "ryanhanwu/How-To-Ask-Questions-The-Smart-Way": {
+    "tag": "提问文化",
+    "intro": "Eric S. Raymond 那篇《提问的智慧》的中文译本，2001 年写到 2014 年，教人怎么把技术问题问到点子上。README 只有标题、版权行和正文，没有任何安装说明——它卖的不是代码，是规矩。今天回流第 14，+7。"
+  },
+  "521xueweihan/HelloGitHub": {
+    "tag": "项目月刊",
+    "intro": "每月 28 号发刊的 GitHub 趣味项目月刊，覆盖入门项目、开源书籍、实战项目、企业级项目。发刊日是 11-28，今天已是第 13 天，+223 比昨天 +235 略降，位次 13 → 15；它仍是中文榜今日第二高的增量，仅次于 LangBot。"
+  },
+  "iDvel/rime-ice": {
+    "tag": "输入法配置",
+    "intro": "雾凇拼音：开箱即用的简体中文 Rime 配置，长期维护的精校词库，全拼双拼都带，适配小狼毫、鼠须管、Fcitx5、iBus，完全离线。README 特意写了「你可以不折腾，一键部署即用；也可以借着详尽注释让 AI 帮你定制改造」——把「可被 AI 二次开发」当成卖点。今天 +24，昨天 +20，位次 20 → 16。"
+  },
+  "zizifn/edgetunnel": {
+    "tag": "边缘代理",
+    "intro": "在 Edge/serverless 运行时里跑 V2Ray 的方案，靠 Cloudflare 之类的边缘节点做转发，仓库本身几乎没有 README 正文，全部信息在代码与 issue 里。今天 +1 却排到第 17——中文榜下半段的位次今天基本靠换手让位，不靠增速。"
+  },
+  "zhayujie/CowAgent": {
+    "tag": "个人 Agent",
+    "intro": "开源的私人 AI agent 与 Agent Harness：主动规划任务，调用工具、技能与 MCP，靠长期记忆、知识库和自我进化逐渐认识你；多 agent、多模型、多渠道，一行命令安装。出自 chatgpt-on-wechat 作者之手。今天回流第 18，+14，增量不高，但基数已经 48K。"
+  },
+  "OI-wiki/OI-wiki": {
+    "tag": "竞赛 Wiki",
+    "intro": "面向 OI / ICPC 选手的开放 Wiki，2018 年从自建站迁到 GitHub 后靠社区共笔长成今天的样子；仓库描述自嘲「某大型游戏线上攻略，内含炫酷算术魔法」。README 只讲一件事：网上资料太散，初学者需要一条系统的路。今天 +10，昨天 +9，位次却从第 10 掉到第 19。"
+  },
+
+  "magnitudedev/magnitude": {
+    "tag": "推理引擎",
+    "intro": "把模型拆开铺到 GPU、RAM、SSD 上的开源推理引擎，让日常的 Mac 和 PC 也能跑起来，Apple Silicon、NVIDIA、AMD、Intel 乃至纯 CPU 都支持；一键就能接上你已经在用的 agent（Pi、OpenCode、Hermes、Codex）。昨天 +1,598，今天 +1,741，位次却从第 1 退到第 2——不是它慢了，是 LangBot 冲了上来。本地推理这条线已经连着霸占全球榜上半段一周。"
+  },
+  "mksglu/context-mode": {
+    "tag": "上下文插件",
+    "intro": "免费本地插件，给 11 个编码 agent 用，核心只有一件事：把工具输出挡在上下文窗口之外，配沙箱与 SQLite FTS5 检索，README 自称能少 99% 的上下文字节，且零遥测。它还顺手在 README 里贴了自己的成绩：36K star、110 万 npm 下载、上过 HN 首页。今天 +438，昨天 +114，近四倍，位次 6 → 3。"
+  },
+  "forcedotcom/sf-skills": {
+    "tag": "技能库",
+    "intro": "Salesforce 官方维护的 agent 技能与插件库，覆盖 Agentforce agent、Lightning 应用、Flow、Apex、SOQL、LWC、对象与字段、权限集，并按 builder 插件打包成带 hooks、commands、MCP 的形态；README 明确说为 Agentforce Vibes 优化、同时兼容其它 AI 工具。今天新进第 4，只有 +6——大厂官方技能库开始往 trending 上挤，是这周的新信号。"
+  },
+  "NousResearch/hermes-agent": {
+    "tag": "自改进 Agent",
+    "intro": "Nous Research 的自改进 agent，README 自称是「唯一带内建学习闭环」的那一个：从经验里造技能、边用边改、主动把知识写下来、检索自己过去的对话，跨会话累积对你的建模。能跑在 5 美元的 VPS、GPU 集群或近乎零成本的 serverless 上，模型随便换（`hermes model` 一条命令）。27 万星的基数上今天还能 +384，新进第 5。"
+  },
+  "hindsightai/hindsight": {
+    "tag": "Agent 记忆",
+    "intro": "Agent 记忆系统，但它把话说得很清楚：多数记忆方案只管「回忆对话历史」，Hindsight 要的是「让 agent 学会」，不只是记住。README 首屏就是一排外链：文档、集成、Cookbook、Benchmarks、arXiv 论文、云服务。今天 +2,235 是全场最高，位次 4 → 6——昨天 +1,573 已经够猛，今天再涨 42%。"
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "tag": "副业指南",
+    "intro": "AI 副业赚钱方案合集：用 AI 做副业、赚外快的案例、工具与平台，中英双语，欢迎 PR 投稿，仓库自封「兼职赚钱方案博物馆」，README 没有一行代码全是目录。今天 +1,184，昨天 +232，五倍，位次 11 → 7——唯一一条非技术类冲进千星线的仓库。"
+  },
+  "zed-industries/gpui": {
+    "tag": "UI 框架",
+    "intro": "Zed 团队自研的 GPU 加速 Rust UI 框架，同时走 immediate 与 retained 两套模式，macOS、Windows、Linux 原生运行，浏览器里走 WebAssembly，iOS 实验性支持，Apache-2.0。README 老实交代自己是 pre-1.0，会跟着 Zed 和 Delta 一起做破坏性变更。今天新进第 8 就 +948，是今天最快的新面孔。"
+  },
+  "koala73/worldmonitor": {
+    "tag": "情报面板",
+    "intro": "开源实时全球情报面板，附带 REST API 与 MCP server：地缘政治、冲突、航运咽喉、市场、国别风险全塞进一个态势感知界面，新闻由 AI 聚合。README 带简中、日、俄三个译本。今天新进第 9，+239，基数已到 92K。"
+  },
+  "MiniMax-AI/minimax-code": {
+    "tag": "编码 Agent",
+    "intro": "MiniMax 的终端编码 agent `mcode`（v0.8.5），把交互式终端 agent 与进程内 agentic runtime 配成一对：可用 MiniMax 账号或 Token Plan，也可自带 OpenAI、Anthropic、Gemini 协议的 key，从终端、CI、Node/Python 应用或 ACP 编辑器接入。README 还挂了一篇 arXiv 技术报告（2612.13801）和中英双语 PDF。今天新进第 10，+201。"
+  },
+  "elastic/elasticsearch": {
+    "tag": "搜索引擎",
+    "intro": "分布式搜索与分析引擎本体，日志、可观测性、向量检索都拿它打底。README 是 README.asciidoc，采集脚本按 README.md 找会扑空，属已知盲区，导读依据仓库描述。今天 +238，昨天 +202，位次 12 → 11——连续第二天站在两百档，而前两天它还钉在 +18 不动。"
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "tag": "本地 AI 工作室",
+    "intro": "桌面端一体化本地 AI 工作室：聊天、生图、生视频、编码 agent 装在一个免费开源应用里，Windows 与 Linux 可用，不需要 Docker、不需要命令行、不需要云。README 只有一句交互口号「装上、选个模型、开用」。两天内从 +504 涨到 +1,102，位次却从第 7 退到第 12——今天全球榜上半段的门槛被抬到了千星。"
+  }
+}
