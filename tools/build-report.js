@@ -82,7 +82,16 @@ function build(period) {
   var isWeekly = period === "weekly";
   var gainWord = isWeekly ? "本周" : "今日";
   var all = set.zh.concat(set.global);
-  var top = all.slice().sort(function (a, b) { return b.today - a.today; }).slice(0, 5);
+  var seenTop = {};
+  var top = all.slice()
+    .sort(function (a, b) { return b.today - a.today; })
+    .filter(function (r) {
+      var k = r.owner + "/" + r.name;
+      if (seenTop[k]) return false;
+      seenTop[k] = 1;
+      return true;
+    })
+    .slice(0, 5);
   var stamp2 = stamp(new Date());
 
   var lines = [
