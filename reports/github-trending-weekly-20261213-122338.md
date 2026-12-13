@@ -1,6 +1,6 @@
 # GitHub Trending 周报 · 2026 年第 50 周（12.07 – 12.13）
 
-> 2026 年 12 月 13 日 星期日 · 2026 年第 50 周 12.07 – 12.13 ｜ 采集时间 2026-12-13 12:19（UTC+8）
+> 2026 年 12 月 13 日 星期日 · 2026 年第 50 周 12.07 – 12.13 ｜ 采集时间 2026-12-13 12:22 GMT+8
 > 数据来源：[中文榜](https://github.com/trending?since=weekly&spoken_language_code=zh) · [全球榜](https://github.com/trending?since=weekly)
 
 共收录 **38** 个仓库（中文版 21，全球版 17），本周新增星标合计 **+88,695**。
@@ -50,6 +50,8 @@
 
 > AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
 
+![langbot-app/LangBot README 配图](../assets/img/2026-12-13/langbot-app__LangBot.jpg)
+
 **导读**：今天 +927，是昨天 +1,556 的六折，可两张榜的第一名都没让位；总星标 23,960。README 一开篇就把定位说清楚：不是又一个「接了大模型的机器人」，而是同时挂 Slack、Discord、Telegram、企微、飞书、钉钉、QQ、WhatsApp、Matrix 的编排层——模型自选（GPT、Claude、Gemini、DeepSeek、Qwen、Ollama），流程画在可视化画布上，插件、MCP、Skills 走扩展市场，还能把 Dify、n8n、Coze 里已有的 agent 直接接到群里。它还额外准备了 llms.txt 与内置 MCP Server，让 coding agent 自己把 LangBot 装起来。
 
 - 语言：Python
@@ -94,6 +96,8 @@
 
 > 😘 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）
 
+![521xueweihan/GitHub520 README 配图](../assets/img/2026-12-13/521xueweihan__GitHub520.jpg)
+
 **导读**：解决 GitHub 图裂、加载慢的 hosts 方案，不用装任何东西。今天 +15，昨天 +21。总 30,562 星、2,777 fork。README 就是一份 hosts 列表加自动更新脚本，逻辑简单到没有讨论空间，却一直是中文榜的常客。
 
 - 语言：Python
@@ -127,6 +131,8 @@
 
 > 个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡
 
+![lizhipay/acg-faka README 配图](../assets/img/2026-12-13/lizhipay__acg-faka.jpg)
+
 **导读**：二次元发卡系统，PHP 8 写的自动发卡与个人店铺：卡密自动发货、插件化支付、分站、店铺对接、应用商店，装完就能卖虚拟商品。今天 +19，昨天 +11，位次从第 3 掉到第 11。总 6,087 星。
 
 - 语言：PHP
@@ -137,6 +143,8 @@
 ### 9. iDvel / rime-ice
 
 > Rime 配置：雾凇拼音 | 长期维护的简体词库
+
+![iDvel/rime-ice README 配图](../assets/img/2026-12-13/iDvel__rime-ice.jpg)
 
 **导读**：雾凇拼音，Rime 的简体词库与配置。今天 +12，昨天 +33，掉速明显。总 20,649 星。README 主打「长期维护」四个字，后面接安装步骤、词库更新日志与自定义指南——它的价值全在词库的日常增补上，不在代码。
 
@@ -149,6 +157,8 @@
 
 > Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.
 
+![ccfos/nightingale README 配图](../assets/img/2026-12-13/ccfos__nightingale.jpg)
+
 **导读**：开源自托管的告警平台，覆盖指标、日志与数据库，内置 AI agent 与 MCP server。今天 +3，昨天也是 +3，两天数值一模一样——这类基础设施仓库在 trending 上的 today 常驻不动，多是页面快照未刷新，不是真的零关注。总 13,574 星。
 
 - 语言：Go
@@ -159,6 +169,8 @@
 ### 11. YunaiV / ruoyi-vue-pro
 
 > 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！
+
+![YunaiV/ruoyi-vue-pro README 配图](../assets/img/2026-12-13/YunaiV__ruoyi-vue-pro.jpg)
 
 **导读**：Spring Boot + MyBatis Plus + Vue & Element 的后台全家桶：RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付短信、商城 CRM ERP MES IM、大模型与 IoT 全在一个仓库。今天 +18，昨天 +24，位次却从第 2 掉到第 4——榜单前段换了一批人。总 40,964 星。
 
@@ -182,6 +194,8 @@
 
 > ehviewer，用爱发电，快乐前行
 
+![xiaojieonly/Ehviewer_CN_SXJ README 配图](../assets/img/2026-12-13/xiaojieonly__Ehviewer_CN_SXJ.jpg)
+
 **导读**：ehviewer 的国内维护分支，今天 +59，昨天 +55，是中文榜里少见的连续加速项。总 30,339 星。README 很短：项目说明、编译方式、免责声明三块，功能更新写在 release note 里。
 
 - 语言：C
@@ -192,6 +206,8 @@
 ### 14. halo-dev / halo
 
 > Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。
+
+![halo-dev/halo README 配图](../assets/img/2026-12-13/halo-dev__halo.jpg)
 
 **导读**：开源建站工具，从个人博客、知识库到企业官网、在线商城都能搭。今天 +20，昨天 +26。总 40,660 星、10,315 fork。README 是一段产品介绍加一条 Docker 启动命令，插件与主题生态放在独立仓库。
 
@@ -204,6 +220,8 @@
 
 > 开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader.
 
+![ScottSloan/Bili23-Downloader README 配图](../assets/img/2026-12-13/ScottSloan__Bili23-Downloader.jpg)
+
 **导读**：B 站视频下载工具：多线程加速、音视频分离、弹幕与元数据抓取、自定义命名与分类，带跨平台 GUI。今天 +45，昨天 +39，是中文榜今日第五高。总 9,901 星。
 
 - 语言：Python
@@ -215,6 +233,8 @@
 
 > 文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passcode Sharing Text, Files, Like Taking Express Delivery for Files）
 
+![vastsa/FileCodeBox README 配图](../assets/img/2026-12-13/vastsa__FileCodeBox.jpg)
+
 **导读**：文件快递柜：匿名口令分享文本与文件，像拿快递一样取文件。本周 +46。总 8,877 星。README 主打一条 Docker 命令起服务，取件码代替账号，适合内网或临时传文件。
 
 - 语言：Python
@@ -225,6 +245,8 @@
 ### 17. JoeanAmier / TikTokDownloader
 
 > 抖音 / TikTok 平台作品下载/数据采集工具
+
+![JoeanAmier/TikTokDownloader README 配图](../assets/img/2026-12-13/JoeanAmier__TikTokDownloader.jpg)
 
 **导读**：抖音 / TikTok 平台的作品下载与数据采集工具。本周 +147，上周 +181，掉了两成。总 18,057 星。README 是详尽的参数与接口说明，一直在跟进平台改版。
 
@@ -318,6 +340,8 @@
 
 > Local inference engine optimized for NVIDIA Blackwell
 
+![jesdga95/basalt README 配图](../assets/img/2026-12-13/jesdga95__basalt.jpg)
+
 **导读**：针对 NVIDIA Blackwell 优化的本地推理引擎。本周 +3,362。总 6,495 星。上周它还在日榜上单日贡献 +1,741，这周直接站进周榜前三档——本地推理这条线是整个十二月的固定主角。
 
 - 语言：C++
@@ -339,6 +363,8 @@
 ### 4. langbot-app / LangBot
 
 > AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+
+![langbot-app/LangBot README 配图](../assets/img/2026-12-13/langbot-app__LangBot.jpg)
 
 **导读**：今天 +927，是昨天 +1,556 的六折，可两张榜的第一名都没让位；总星标 23,960。README 一开篇就把定位说清楚：不是又一个「接了大模型的机器人」，而是同时挂 Slack、Discord、Telegram、企微、飞书、钉钉、QQ、WhatsApp、Matrix 的编排层——模型自选（GPT、Claude、Gemini、DeepSeek、Qwen、Ollama），流程画在可视化画布上，插件、MCP、Skills 走扩展市场，还能把 Dify、n8n、Coze 里已有的 agent 直接接到群里。它还额外准备了 llms.txt 与内置 MCP Server，让 coding agent 自己把 LangBot 装起来。
 
@@ -373,6 +399,8 @@
 
 > （仓库无描述）
 
+![andrewyng/openworker README 配图](../assets/img/2026-12-13/andrewyng__openworker.jpg)
+
 **导读**：吴恩达团队的桌面 AI 同事（OpenWorker Desktop App）与 agent harness SDK：全部在本机跑，自带模型 key 或接 Ollama，25+ 连接器；权限分级、每个动作留审计痕迹，命令还能关进 NVIDIA OpenShell 沙箱。SDK 用 TypeScript 或 Rust，直接嵌进自己的应用。本周 +2,656。总 23,353 星。
 
 - 语言：Python
@@ -383,6 +411,8 @@
 ### 8. Infisical / infisical
 
 > Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+
+![Infisical/infisical README 配图](../assets/img/2026-12-13/Infisical__infisical.jpg)
 
 **导读**：开源密钥与证书管理平台，现在把自己重新定位成「保护 secrets、证书、访问与 AI Agents」的那一层。本周 +2,254，上周只有 +499，4.5 倍。总 33,906 星。企业侧的 AI 落地，先要解决的往往就是凭据怎么发。
 
@@ -395,6 +425,8 @@
 
 > Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
+![stablyai/orca README 配图](../assets/img/2026-12-13/stablyai__orca.jpg)
+
 **导读**：用你自己的订阅跑一队 bot（Claude Code、Grok、Codex 等），桌面、手机、远程运行时都能挂。本周 +19,818，占全球周榜总量的 25%，比上周 +14,537 又涨 36%。总 178,011 星。
 
 - 语言：TypeScript
@@ -406,6 +438,8 @@
 
 > Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
+![mksglu/context-mode README 配图](../assets/img/2026-12-13/mksglu__context-mode.jpg)
+
 **导读**：昨天 +468，今天 +1,274，2.7 倍，坐稳全球榜第一。它解决一个很具体的问题：把工具输出挡在 agent 的上下文窗口外——沙箱加 SQLite FTS5 检索，号称省掉 99% 的字节。本地运行、零遥测、免费，兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 个 agent。README 开头直接摊数字：38K stars、110 万 npm 下载。
 
 - 语言：JavaScript
@@ -416,6 +450,8 @@
 ### 11. jundot / omlx
 
 > LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar
+
+![jundot/omlx README 配图](../assets/img/2026-12-13/jundot__omlx.jpg)
 
 **导读**：Apple Silicon 上的 LLM 推理服务，连续批处理加 SSD 缓存，从 macOS 菜单栏管理。本周 +1,245，上周只有 +81——十五倍，是本周涨幅最夸张的一条。总 25,592 星。
 
@@ -450,6 +486,8 @@
 
 > Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 
+![unslothai/unsloth README 配图](../assets/img/2026-12-13/unslothai__unsloth.jpg)
+
 **导读**：本地跑与训练 LLM、扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX。本周 +2,659，上周只 +181——十四倍。总 83,698 星。
 
 - 语言：Python
@@ -472,6 +510,8 @@
 
 > Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
+![koala73/worldmonitor README 配图](../assets/img/2026-12-13/koala73__worldmonitor.jpg)
+
 **导读**：实时全球情报仪表盘：地缘政治、冲突、航运咽喉、市场、国家风险收在一个界面里。今天 +607，昨天 +675。总 93,614 星。README 除了一行自托管脚本，还给了 CLI、Python / Ruby / Go SDK、MCP server，以及科技、金融、大宗、能源、快乐版一串子站。
 
 - 语言：TypeScript
@@ -482,6 +522,8 @@
 ### 17. ArnasDon / wacrm
 
 > Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
+
+![ArnasDon/wacrm README 配图](../assets/img/2026-12-13/ArnasDon__wacrm.jpg)
 
 **导读**：可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售漏斗、群发、无代码自动化，fork 下来换个牌子就能开张。本周 +1,389，上周 +167，八倍。总 4,596 星却有 7,932 fork——fork 比 star 多一倍多，说明大家是拿去改而不是拿去收藏。
 
@@ -498,4 +540,4 @@
 - 「简介」为仓库在 GitHub 上的原始描述；「导读」为基于 README 的整理与中文编译，非逐字翻译。
 - 配图取自仓库 README，已等比缩放并转存为 jpg（最长边 ≤ 1024px、单张 < 1MB）；文中路径相对于项目根目录，版权归原作者所有。
 - 网页版：打开 `index.html`，右上角切换「日报 / 周报」与日期。
-- 本文档由 `tools/build-report.js` 于 2026/12/13 12:20:14 生成。
+- 本文档由 `tools/build-report.js` 于 2026/12/13 12:23:38 生成。

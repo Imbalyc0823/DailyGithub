@@ -3,7 +3,7 @@
  *           https://github.com/trending?since=daily
  *           https://github.com/trending?since=weekly&spoken_language_code=zh
  *           https://github.com/trending?since=weekly
- * 采集时间：2026-12-13 12:19（UTC+8）
+ * 采集时间：2026-12-13 12:22 GMT+8
  * 说明：stars / today 为采集时刻页面展示值（weekly 段的 today 为本周新增星标）；
  *       intro 为基于 README 的导读（全球版为中文编译）；img 为 README 配图转存后的本地 jpg。
  * 由 tools/build-data.js 生成，请勿手工编辑。
@@ -13,7 +13,7 @@ window.GH_TRENDING["2026-12-13"] = {
  "date": "2026-12-13",
  "label": "2026 年 12 月 13 日",
  "weekday": "星期日",
- "collectedAt": "2026-12-13 12:19（UTC+8）",
+ "collectedAt": "2026-12-13 12:22 GMT+8",
  "sources": {
   "zh": "https://github.com/trending?since=daily&spoken_language_code=zh",
   "global": "https://github.com/trending?since=daily"
@@ -27,7 +27,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 927,
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "intro": "今天 +927，是昨天 +1,556 的六折，可两张榜的第一名都没让位；总星标 23,960。README 一开篇就把定位说清楚：不是又一个「接了大模型的机器人」，而是同时挂 Slack、Discord、Telegram、企微、飞书、钉钉、QQ、WhatsApp、Matrix 的编排层——模型自选（GPT、Claude、Gemini、DeepSeek、Qwen、Ollama），流程画在可视化画布上，插件、MCP、Skills 走扩展市场，还能把 Dify、n8n、Coze 里已有的 agent 直接接到群里。它还额外准备了 llms.txt 与内置 MCP Server，让 coding agent 自己把 LangBot 装起来。",
-   "tag": "机器人平台"
+   "tag": "机器人平台",
+   "img": "assets/img/2026-12-13/langbot-app__LangBot.jpg",
+   "imgW": 548,
+   "imgH": 548
   },
   {
    "owner": "Anduin2017",
@@ -57,7 +60,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 18,
    "desc": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
    "intro": "Spring Boot + MyBatis Plus + Vue & Element 的后台全家桶：RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付短信、商城 CRM ERP MES IM、大模型与 IoT 全在一个仓库。今天 +18，昨天 +24，位次却从第 2 掉到第 4——榜单前段换了一批人。总 40,964 星。",
-   "tag": "后台框架"
+   "tag": "后台框架",
+   "img": "assets/img/2026-12-13/YunaiV__ruoyi-vue-pro.jpg",
+   "imgW": 1024,
+   "imgH": 708
   },
   {
    "owner": "ruanyf",
@@ -77,7 +83,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 15,
    "desc": "😘 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）",
    "intro": "解决 GitHub 图裂、加载慢的 hosts 方案，不用装任何东西。今天 +15，昨天 +21。总 30,562 星、2,777 fork。README 就是一份 hosts 列表加自动更新脚本，逻辑简单到没有讨论空间，却一直是中文榜的常客。",
-   "tag": "访问加速"
+   "tag": "访问加速",
+   "img": "assets/img/2026-12-13/521xueweihan__GitHub520.jpg",
+   "imgW": 1024,
+   "imgH": 644
   },
   {
    "owner": "lss233",
@@ -87,7 +96,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 2,
    "desc": "🤖 可 DIY 的多模态 AI 聊天机器人 | 🚀 快速接入 微信、 QQ、Telegram、等聊天平台 | 🦈支持DeepSeek、Grok、Claude、Ollama、Gemini、OpenAI | 工作流系统、网页搜索、AI画图、人设调教、虚拟女仆、语音对话 |",
    "intro": "回流。可 DIY 的多模态聊天机器人：接微信、QQ、Telegram，模型支持 DeepSeek、Grok、Claude、Ollama、Gemini，自带工作流、网页搜索、AI 画图、人设调教与语音对话。今天只 +2，是它上榜这几天的低点。总 19,352 星。",
-   "tag": "聊天机器人"
+   "tag": "聊天机器人",
+   "img": "assets/img/2026-12-13/lss233__kirara-ai.jpg",
+   "imgW": 1024,
+   "imgH": 422
   },
   {
    "owner": "xiaojieonly",
@@ -97,7 +109,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 59,
    "desc": "ehviewer，用爱发电，快乐前行",
    "intro": "ehviewer 的国内维护分支，今天 +59，昨天 +55，是中文榜里少见的连续加速项。总 30,339 星。README 很短：项目说明、编译方式、免责声明三块，功能更新写在 release note 里。",
-   "tag": "阅读客户端"
+   "tag": "阅读客户端",
+   "img": "assets/img/2026-12-13/xiaojieonly__Ehviewer_CN_SXJ.jpg",
+   "imgW": 512,
+   "imgH": 512
   },
   {
    "owner": "iDvel",
@@ -107,7 +122,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 12,
    "desc": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
    "intro": "雾凇拼音，Rime 的简体词库与配置。今天 +12，昨天 +33，掉速明显。总 20,649 星。README 主打「长期维护」四个字，后面接安装步骤、词库更新日志与自定义指南——它的价值全在词库的日常增补上，不在代码。",
-   "tag": "输入法配置"
+   "tag": "输入法配置",
+   "img": "assets/img/2026-12-13/iDvel__rime-ice.jpg",
+   "imgW": 1024,
+   "imgH": 313
   },
   {
    "owner": "shadow1ng",
@@ -117,7 +135,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 5,
    "desc": "一款内网综合扫描工具，方便一键自动化、全方位漏扫扫描。(An intranet comprehensive scanning tool, enabling one-click automated, all-round vulnerability scanning)",
    "intro": "内网综合扫描工具，一键自动化、全方位漏扫。今天 +5，昨天 +6，几乎贴着地板。总 14,894 星。README 是参数表：目标格式、端口范围、爆破模块、代理与输出格式，安全圈用了很多年的老工具。",
-   "tag": "安全扫描"
+   "tag": "安全扫描",
+   "img": "assets/img/2026-12-13/shadow1ng__fscan.jpg",
+   "imgW": 1024,
+   "imgH": 541
   },
   {
    "owner": "lizhipay",
@@ -127,7 +148,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 19,
    "desc": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
    "intro": "二次元发卡系统，PHP 8 写的自动发卡与个人店铺：卡密自动发货、插件化支付、分站、店铺对接、应用商店，装完就能卖虚拟商品。今天 +19，昨天 +11，位次从第 3 掉到第 11。总 6,087 星。",
-   "tag": "发卡系统"
+   "tag": "发卡系统",
+   "img": "assets/img/2026-12-13/lizhipay__acg-faka.jpg",
+   "imgW": 620,
+   "imgH": 623
   },
   {
    "owner": "RapidAI",
@@ -147,7 +171,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 20,
    "desc": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
    "intro": "开源建站工具，从个人博客、知识库到企业官网、在线商城都能搭。今天 +20，昨天 +26。总 40,660 星、10,315 fork。README 是一段产品介绍加一条 Docker 启动命令，插件与主题生态放在独立仓库。",
-   "tag": "建站工具"
+   "tag": "建站工具",
+   "img": "assets/img/2026-12-13/halo-dev__halo.jpg",
+   "imgW": 1024,
+   "imgH": 536
   },
   {
    "owner": "ScottSloan",
@@ -157,7 +184,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 45,
    "desc": "开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader.",
    "intro": "B 站视频下载工具：多线程加速、音视频分离、弹幕与元数据抓取、自定义命名与分类，带跨平台 GUI。今天 +45，昨天 +39，是中文榜今日第五高。总 9,901 星。",
-   "tag": "视频下载"
+   "tag": "视频下载",
+   "img": "assets/img/2026-12-13/ScottSloan__Bili23-Downloader.jpg",
+   "imgW": 1024,
+   "imgH": 512
   },
   {
    "owner": "whyour",
@@ -177,7 +207,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 3,
    "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
    "intro": "开源自托管的告警平台，覆盖指标、日志与数据库，内置 AI agent 与 MCP server。今天 +3，昨天也是 +3，两天数值一模一样——这类基础设施仓库在 trending 上的 today 常驻不动，多是页面快照未刷新，不是真的零关注。总 13,574 星。",
-   "tag": "监控告警"
+   "tag": "监控告警",
+   "img": "assets/img/2026-12-13/ccfos__nightingale.jpg",
+   "imgW": 648,
+   "imgH": 720
   },
   {
    "owner": "aoaostar",
@@ -197,7 +230,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 3,
    "desc": "🤖 AI Gateway | AI Native API Gateway",
    "intro": "阿里开源的 AI Gateway / AI Native API Gateway，基于 Envoy 与 Istio。今天 +3。总 9,954 星。README 主打「AI 网关」这层能力：多模型代理、Token 限流、语义缓存、MCP 服务托管，把传统流量网关和大模型调用管在一起。",
-   "tag": "AI 网关"
+   "tag": "AI 网关",
+   "img": "assets/img/2026-12-13/higress-group__higress.jpg",
+   "imgW": 960,
+   "imgH": 290
   },
   {
    "owner": "zhayujie",
@@ -207,7 +243,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 11,
    "desc": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
    "intro": "开源个人 AI 助手：自己规划任务、调用工具与技能、靠记忆与知识库持续进化，多智能体、多模型、多渠道，一行命令安装。今天 +11，昨天未上榜。总 48,325 星、10,468 fork。",
-   "tag": "个人 Agent"
+   "tag": "个人 Agent",
+   "img": "assets/img/2026-12-13/zhayujie__CowAgent.jpg",
+   "imgW": 1024,
+   "imgH": 454
   },
   {
    "owner": "timqian",
@@ -227,7 +266,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 2,
    "desc": "Android Full-Stack Device Control Platform: WebRTC/H.264 remote desktop, UI/OCR/image-matching automation, one-click MITM, built-in Frida, proxy/VPN/frp/P2P networking, MCP/Agent, 160+ APIs, designed for multi-device clusters and engineered deployments.",
    "intro": "新面孔。Android 逆向与自动化框架，README 用一串反问开场：是不是要在手机上装一堆代理插件、异地操作千里之外的手机、给云手机厂商的 IP 切换和远程 ADB 甚至 logcat 付费？一个 LAMDA 全解决。零依赖只要 root，公网服务器可管全球设备，内置 frida 暴露 Java 接口、一键中间人、把手机变移动网络代理。今天 +2，总 8,814 星。",
-   "tag": "安卓逆向"
+   "tag": "安卓逆向",
+   "img": "assets/img/2026-12-13/firerpa__lamda.jpg",
+   "imgW": 1024,
+   "imgH": 562
   },
   {
    "owner": "MaaAssistantArknights",
@@ -237,7 +279,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 12,
    "desc": "《明日方舟》小助手，全日常一键长草！| A one-click tool for the daily tasks of Arknights, supporting all clients.",
    "intro": "《明日方舟》小助手，日常一键清完。今天 +12。总 25,079 星、3,013 fork。README 是图文并茂的安装向导：模拟器分辨率怎么设、各客户端（官服、B 服、国际服）如何适配、任务顺序怎么排。",
-   "tag": "游戏助手"
+   "tag": "游戏助手",
+   "img": "assets/img/2026-12-13/MaaAssistantArknights__MaaAssistantArknights.jpg",
+   "imgW": 512,
+   "imgH": 512
   }
  ],
  "global": [
@@ -249,7 +294,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 1274,
    "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
    "intro": "昨天 +468，今天 +1,274，2.7 倍，坐稳全球榜第一。它解决一个很具体的问题：把工具输出挡在 agent 的上下文窗口外——沙箱加 SQLite FTS5 检索，号称省掉 99% 的字节。本地运行、零遥测、免费，兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 个 agent。README 开头直接摊数字：38K stars、110 万 npm 下载。",
-   "tag": "上下文插件"
+   "tag": "上下文插件",
+   "img": "assets/img/2026-12-13/mksglu__context-mode.jpg",
+   "imgW": 1024,
+   "imgH": 512
   },
   {
    "owner": "zed-industries",
@@ -269,7 +317,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 927,
    "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
    "intro": "今天 +927，是昨天 +1,556 的六折，可两张榜的第一名都没让位；总星标 23,960。README 一开篇就把定位说清楚：不是又一个「接了大模型的机器人」，而是同时挂 Slack、Discord、Telegram、企微、飞书、钉钉、QQ、WhatsApp、Matrix 的编排层——模型自选（GPT、Claude、Gemini、DeepSeek、Qwen、Ollama），流程画在可视化画布上，插件、MCP、Skills 走扩展市场，还能把 Dify、n8n、Coze 里已有的 agent 直接接到群里。它还额外准备了 llms.txt 与内置 MCP Server，让 coding agent 自己把 LangBot 装起来。",
-   "tag": "机器人平台"
+   "tag": "机器人平台",
+   "img": "assets/img/2026-12-13/langbot-app__LangBot.jpg",
+   "imgW": 548,
+   "imgH": 548
   },
   {
    "owner": "BaaRai",
@@ -279,7 +330,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 1090,
    "desc": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
    "intro": "新面孔，却已经 39,387 星、14,397 fork——它是 Autumn-27/ARTEX 的社区延续版。自托管、模型无关的自主渗透测试系统：planner 把目标拆成 intent，worker 用真实工具执行，结果写回两张图（目标资产图与探索过程图），每条发现都带着抓到的请求响应当证据。今天 +1,090，全球第三。",
-   "tag": "安全智能体"
+   "tag": "安全智能体",
+   "img": "assets/img/2026-12-13/BaaRai__ARTEX.jpg",
+   "imgW": 1024,
+   "imgH": 640
   },
   {
    "owner": "PathOfBuildingCommunity",
@@ -289,7 +343,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 108,
    "desc": "",
    "intro": "《流放之路 2》的离线 BD 规划器，今天 +108，是昨天 +17 的六倍。总 2,208 星、914 fork。README 是功能清单：技能 DPS 与持续伤害计算、天赋树规划（含珠宝半径与转换）、装备粘贴导入与合成、导入官方角色链接、生成共享码。",
-   "tag": "BD 规划器"
+   "tag": "BD 规划器",
+   "img": "assets/img/2026-12-13/PathOfBuildingCommunity__PathOfBuilding-PoE2.jpg",
+   "imgW": 1024,
+   "imgH": 564
   },
   {
    "owner": "cloudflare",
@@ -309,7 +366,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 607,
    "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
    "intro": "实时全球情报仪表盘：地缘政治、冲突、航运咽喉、市场、国家风险收在一个界面里。今天 +607，昨天 +675。总 93,614 星。README 除了一行自托管脚本，还给了 CLI、Python / Ruby / Go SDK、MCP server，以及科技、金融、大宗、能源、快乐版一串子站。",
-   "tag": "情报仪表盘"
+   "tag": "情报仪表盘",
+   "img": "assets/img/2026-12-13/koala73__worldmonitor.jpg",
+   "imgW": 1024,
+   "imgH": 666
   },
   {
    "owner": "CopilotKit",
@@ -339,7 +399,10 @@ window.GH_TRENDING["2026-12-13"] = {
    "today": 1109,
    "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
    "intro": "让 agent 像「屋里最懒的资深工程师」那样思考：最好的代码是你从没写过的代码。今天 +1,109，昨天 +643。总 210,755 星。README 是一份行为准则式的 prompt 集，本质是给 agent 加一层「先想清楚要不要动手」的约束。",
-   "tag": "Agent 方法论"
+   "tag": "Agent 方法论",
+   "img": "assets/img/2026-12-13/DietrichGebert__ponytail.jpg",
+   "imgW": 895,
+   "imgH": 1024
   },
   {
    "owner": "weave-os",
@@ -352,11 +415,11 @@ window.GH_TRENDING["2026-12-13"] = {
    "tag": "模型路由"
   }
  ],
- "note": "今天两条榜都在换血，但热度其实是往下走的。中文榜从 17 条涨回 22 条，总量 1,985 → 1,325（-33%），看着像崩了——其实全在 LangBot 一条身上：它从 +1,556 掉到 +927，一张榜就少了 629 星，正好等于全榜跌幅的 95%。把 LangBot 摘掉，其余部分是 429 → 398（-7.2%），只是略微降温。全球榜相反：条数 15 → 12，总量 8,883 → 8,044（-9.4%），但昨天就在榜上的 8 条自己从 4,934 涨到 6,383（+29.4%），跌的是掉出去的那几块石头（hindsight +1,279、ai-money-maker +1,302、xtool +530、minimax-code +413）。今天的主题也很清楚：全球前三全是「给 agent 装护栏」——security-audit-skill +1,416、context-mode +1,274、ARTEX +1,090，一条要求审计结论可独立复现，一条把工具输出挡在上下文窗口外，一条给自主渗透加审批闸门。中文榜则是一场存量回流：22 条里 12 条是老面孔，三个新面孔（AcePanel、LAMDA、青龙）增量加起来只有 9 星。另：全球榜 12 条中有 1 条为成人内容聚合客户端，本站不予收录，故全球卡片为 11 条。本轮 GitHub 出网受限，README 配图未能抓取，卡片改以排版书封呈现。",
+ "note": "今天两条榜都在换血，但热度其实是往下走的。中文榜从 17 条涨回 22 条，总量 1,985 → 1,325（-33%），看着像崩了——其实全在 LangBot 一条身上：它从 +1,556 掉到 +927，一张榜就少了 629 星，正好等于全榜跌幅的 95%。把 LangBot 摘掉，其余部分是 429 → 398（-7.2%），只是略微降温。全球榜相反：条数 15 → 12，总量 8,883 → 8,044（-9.4%），但昨天就在榜上的 8 条自己从 4,934 涨到 6,383（+29.4%），跌的是掉出去的那几块石头（hindsight +1,279、ai-money-maker +1,302、xtool +530、minimax-code +413）。今天的主题也很清楚：全球前三全是「给 agent 装护栏」——security-audit-skill +1,416、context-mode +1,274、ARTEX +1,090，一条要求审计结论可独立复现，一条把工具输出挡在上下文窗口外，一条给自主渗透加审批闸门。中文榜则是一场存量回流：22 条里 12 条是老面孔，三个新面孔（AcePanel、LAMDA、青龙）增量加起来只有 9 星。另：全球榜 12 条中有 1 条为成人内容聚合客户端，本站不予收录，故全球卡片为 11 条。本轮 56 个唯一仓库里有 29 个抓到可用配图，其余以排版书封呈现。",
  "weekly": {
   "label": "2026 年第 50 周",
   "range": "12.07 – 12.13",
-  "collectedAt": "2026-12-13 12:19（UTC+8）",
+  "collectedAt": "2026-12-13 12:22 GMT+8",
   "sources": {
    "zh": "https://github.com/trending?since=weekly&spoken_language_code=zh",
    "global": "https://github.com/trending?since=weekly"
@@ -370,7 +433,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 4248,
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "intro": "今天 +927，是昨天 +1,556 的六折，可两张榜的第一名都没让位；总星标 23,960。README 一开篇就把定位说清楚：不是又一个「接了大模型的机器人」，而是同时挂 Slack、Discord、Telegram、企微、飞书、钉钉、QQ、WhatsApp、Matrix 的编排层——模型自选（GPT、Claude、Gemini、DeepSeek、Qwen、Ollama），流程画在可视化画布上，插件、MCP、Skills 走扩展市场，还能把 Dify、n8n、Coze 里已有的 agent 直接接到群里。它还额外准备了 llms.txt 与内置 MCP Server，让 coding agent 自己把 LangBot 装起来。",
-    "tag": "机器人平台"
+    "tag": "机器人平台",
+    "img": "assets/img/2026-12-13/langbot-app__LangBot.jpg",
+    "imgW": 548,
+    "imgH": 548
    },
    {
     "owner": "1c7",
@@ -410,7 +476,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 155,
     "desc": "😘 让你“爱”上 GitHub，解决访问时图裂、加载慢的问题。（无需安装）",
     "intro": "解决 GitHub 图裂、加载慢的 hosts 方案，不用装任何东西。今天 +15，昨天 +21。总 30,562 星、2,777 fork。README 就是一份 hosts 列表加自动更新脚本，逻辑简单到没有讨论空间，却一直是中文榜的常客。",
-    "tag": "访问加速"
+    "tag": "访问加速",
+    "img": "assets/img/2026-12-13/521xueweihan__GitHub520.jpg",
+    "imgW": 1024,
+    "imgH": 644
    },
    {
     "owner": "ruanyf",
@@ -440,7 +509,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 92,
     "desc": "个人发卡源码，发卡系统，二次元发卡系统，二次元发卡源码，发卡程序，动漫发卡，PHP发卡源码，异次元发卡",
     "intro": "二次元发卡系统，PHP 8 写的自动发卡与个人店铺：卡密自动发货、插件化支付、分站、店铺对接、应用商店，装完就能卖虚拟商品。今天 +19，昨天 +11，位次从第 3 掉到第 11。总 6,087 星。",
-    "tag": "发卡系统"
+    "tag": "发卡系统",
+    "img": "assets/img/2026-12-13/lizhipay__acg-faka.jpg",
+    "imgW": 620,
+    "imgH": 623
    },
    {
     "owner": "iDvel",
@@ -450,7 +522,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 140,
     "desc": "Rime 配置：雾凇拼音 | 长期维护的简体词库",
     "intro": "雾凇拼音，Rime 的简体词库与配置。今天 +12，昨天 +33，掉速明显。总 20,649 星。README 主打「长期维护」四个字，后面接安装步骤、词库更新日志与自定义指南——它的价值全在词库的日常增补上，不在代码。",
-    "tag": "输入法配置"
+    "tag": "输入法配置",
+    "img": "assets/img/2026-12-13/iDvel__rime-ice.jpg",
+    "imgW": 1024,
+    "imgH": 313
    },
    {
     "owner": "ccfos",
@@ -460,7 +535,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 32,
     "desc": "Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent and MCP server.",
     "intro": "开源自托管的告警平台，覆盖指标、日志与数据库，内置 AI agent 与 MCP server。今天 +3，昨天也是 +3，两天数值一模一样——这类基础设施仓库在 trending 上的 today 常驻不动，多是页面快照未刷新，不是真的零关注。总 13,574 星。",
-    "tag": "监控告警"
+    "tag": "监控告警",
+    "img": "assets/img/2026-12-13/ccfos__nightingale.jpg",
+    "imgW": 648,
+    "imgH": 720
    },
    {
     "owner": "YunaiV",
@@ -470,7 +548,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 177,
     "desc": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
     "intro": "Spring Boot + MyBatis Plus + Vue & Element 的后台全家桶：RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付短信、商城 CRM ERP MES IM、大模型与 IoT 全在一个仓库。今天 +18，昨天 +24，位次却从第 2 掉到第 4——榜单前段换了一批人。总 40,964 星。",
-    "tag": "后台框架"
+    "tag": "后台框架",
+    "img": "assets/img/2026-12-13/YunaiV__ruoyi-vue-pro.jpg",
+    "imgW": 1024,
+    "imgH": 708
    },
    {
     "owner": "timqian",
@@ -490,7 +571,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 367,
     "desc": "ehviewer，用爱发电，快乐前行",
     "intro": "ehviewer 的国内维护分支，今天 +59，昨天 +55，是中文榜里少见的连续加速项。总 30,339 星。README 很短：项目说明、编译方式、免责声明三块，功能更新写在 release note 里。",
-    "tag": "阅读客户端"
+    "tag": "阅读客户端",
+    "img": "assets/img/2026-12-13/xiaojieonly__Ehviewer_CN_SXJ.jpg",
+    "imgW": 512,
+    "imgH": 512
    },
    {
     "owner": "halo-dev",
@@ -500,7 +584,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 182,
     "desc": "Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。",
     "intro": "开源建站工具，从个人博客、知识库到企业官网、在线商城都能搭。今天 +20，昨天 +26。总 40,660 星、10,315 fork。README 是一段产品介绍加一条 Docker 启动命令，插件与主题生态放在独立仓库。",
-    "tag": "建站工具"
+    "tag": "建站工具",
+    "img": "assets/img/2026-12-13/halo-dev__halo.jpg",
+    "imgW": 1024,
+    "imgH": 536
    },
    {
     "owner": "ScottSloan",
@@ -510,7 +597,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 293,
     "desc": "开源、免费、跨平台的 B 站视频下载工具，支持多线程加速、音视频分离、弹幕元数据获取、自定义命名与分类等功能。Open Source, Free, Cross-Platform Bilibili Video Downloader.",
     "intro": "B 站视频下载工具：多线程加速、音视频分离、弹幕与元数据抓取、自定义命名与分类，带跨平台 GUI。今天 +45，昨天 +39，是中文榜今日第五高。总 9,901 星。",
-    "tag": "视频下载"
+    "tag": "视频下载",
+    "img": "assets/img/2026-12-13/ScottSloan__Bili23-Downloader.jpg",
+    "imgW": 1024,
+    "imgH": 512
    },
    {
     "owner": "vastsa",
@@ -520,7 +610,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 46,
     "desc": "文件快递柜-匿名口令分享文本，文件，像拿快递一样取文件（FileCodeBox - File Express Cabinet - Anonymous Passcode Sharing Text, Files, Like Taking Express Delivery for Files）",
     "intro": "文件快递柜：匿名口令分享文本与文件，像拿快递一样取文件。本周 +46。总 8,877 星。README 主打一条 Docker 命令起服务，取件码代替账号，适合内网或临时传文件。",
-    "tag": "文件分享"
+    "tag": "文件分享",
+    "img": "assets/img/2026-12-13/vastsa__FileCodeBox.jpg",
+    "imgW": 1024,
+    "imgH": 1024
    },
    {
     "owner": "JoeanAmier",
@@ -530,7 +623,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 147,
     "desc": "抖音 / TikTok 平台作品下载/数据采集工具",
     "intro": "抖音 / TikTok 平台的作品下载与数据采集工具。本周 +147，上周 +181，掉了两成。总 18,057 星。README 是详尽的参数与接口说明，一直在跟进平台改版。",
-    "tag": "数据采集"
+    "tag": "数据采集",
+    "img": "assets/img/2026-12-13/JoeanAmier__TikTokDownloader.jpg",
+    "imgW": 512,
+    "imgH": 512
    },
    {
     "owner": "Moriafly",
@@ -592,7 +688,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 3362,
     "desc": "Local inference engine optimized for NVIDIA Blackwell",
     "intro": "针对 NVIDIA Blackwell 优化的本地推理引擎。本周 +3,362。总 6,495 星。上周它还在日榜上单日贡献 +1,741，这周直接站进周榜前三档——本地推理这条线是整个十二月的固定主角。",
-    "tag": "推理引擎"
+    "tag": "推理引擎",
+    "img": "assets/img/2026-12-13/jesdga95__basalt.jpg",
+    "imgW": 930,
+    "imgH": 262
    },
    {
     "owner": "BitterSecurity",
@@ -612,7 +711,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 4248,
     "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
     "intro": "今天 +927，是昨天 +1,556 的六折，可两张榜的第一名都没让位；总星标 23,960。README 一开篇就把定位说清楚：不是又一个「接了大模型的机器人」，而是同时挂 Slack、Discord、Telegram、企微、飞书、钉钉、QQ、WhatsApp、Matrix 的编排层——模型自选（GPT、Claude、Gemini、DeepSeek、Qwen、Ollama），流程画在可视化画布上，插件、MCP、Skills 走扩展市场，还能把 Dify、n8n、Coze 里已有的 agent 直接接到群里。它还额外准备了 llms.txt 与内置 MCP Server，让 coding agent 自己把 LangBot 装起来。",
-    "tag": "机器人平台"
+    "tag": "机器人平台",
+    "img": "assets/img/2026-12-13/langbot-app__LangBot.jpg",
+    "imgW": 548,
+    "imgH": 548
    },
    {
     "owner": "thesysdev",
@@ -642,7 +744,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 2656,
     "desc": "",
     "intro": "吴恩达团队的桌面 AI 同事（OpenWorker Desktop App）与 agent harness SDK：全部在本机跑，自带模型 key 或接 Ollama，25+ 连接器；权限分级、每个动作留审计痕迹，命令还能关进 NVIDIA OpenShell 沙箱。SDK 用 TypeScript 或 Rust，直接嵌进自己的应用。本周 +2,656。总 23,353 星。",
-    "tag": "桌面 Agent"
+    "tag": "桌面 Agent",
+    "img": "assets/img/2026-12-13/andrewyng__openworker.jpg",
+    "imgW": 1024,
+    "imgH": 434
    },
    {
     "owner": "Infisical",
@@ -652,7 +757,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 2254,
     "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
     "intro": "开源密钥与证书管理平台，现在把自己重新定位成「保护 secrets、证书、访问与 AI Agents」的那一层。本周 +2,254，上周只有 +499，4.5 倍。总 33,906 星。企业侧的 AI 落地，先要解决的往往就是凭据怎么发。",
-    "tag": "密钥管理"
+    "tag": "密钥管理",
+    "img": "assets/img/2026-12-13/Infisical__infisical.jpg",
+    "imgW": 1024,
+    "imgH": 640
    },
    {
     "owner": "stablyai",
@@ -662,7 +770,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 19818,
     "desc": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
     "intro": "用你自己的订阅跑一队 bot（Claude Code、Grok、Codex 等），桌面、手机、远程运行时都能挂。本周 +19,818，占全球周榜总量的 25%，比上周 +14,537 又涨 36%。总 178,011 星。",
-    "tag": "Bot 集群"
+    "tag": "Bot 集群",
+    "img": "assets/img/2026-12-13/stablyai__orca.jpg",
+    "imgW": 1024,
+    "imgH": 1024
    },
    {
     "owner": "mksglu",
@@ -672,7 +783,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 2655,
     "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "intro": "昨天 +468，今天 +1,274，2.7 倍，坐稳全球榜第一。它解决一个很具体的问题：把工具输出挡在 agent 的上下文窗口外——沙箱加 SQLite FTS5 检索，号称省掉 99% 的字节。本地运行、零遥测、免费，兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等 11 个 agent。README 开头直接摊数字：38K stars、110 万 npm 下载。",
-    "tag": "上下文插件"
+    "tag": "上下文插件",
+    "img": "assets/img/2026-12-13/mksglu__context-mode.jpg",
+    "imgW": 1024,
+    "imgH": 512
    },
    {
     "owner": "jundot",
@@ -682,7 +796,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 1245,
     "desc": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
     "intro": "Apple Silicon 上的 LLM 推理服务，连续批处理加 SSD 缓存，从 macOS 菜单栏管理。本周 +1,245，上周只有 +81——十五倍，是本周涨幅最夸张的一条。总 25,592 星。",
-    "tag": "本地推理"
+    "tag": "本地推理",
+    "img": "assets/img/2026-12-13/jundot__omlx.jpg",
+    "imgW": 1024,
+    "imgH": 802
    },
    {
     "owner": "VoltAgent",
@@ -712,7 +829,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 2659,
     "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
     "intro": "本地跑与训练 LLM、扩散模型的 UI，支持 GGUF、MLX、Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX。本周 +2,659，上周只 +181——十四倍。总 83,698 星。",
-    "tag": "模型微调"
+    "tag": "模型微调",
+    "img": "assets/img/2026-12-13/unslothai__unsloth.jpg",
+    "imgW": 1024,
+    "imgH": 318
    },
    {
     "owner": "bitcoin",
@@ -732,7 +852,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 1817,
     "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
     "intro": "实时全球情报仪表盘：地缘政治、冲突、航运咽喉、市场、国家风险收在一个界面里。今天 +607，昨天 +675。总 93,614 星。README 除了一行自托管脚本，还给了 CLI、Python / Ruby / Go SDK、MCP server，以及科技、金融、大宗、能源、快乐版一串子站。",
-    "tag": "情报仪表盘"
+    "tag": "情报仪表盘",
+    "img": "assets/img/2026-12-13/koala73__worldmonitor.jpg",
+    "imgW": 1024,
+    "imgH": 666
    },
    {
     "owner": "ArnasDon",
@@ -742,7 +865,10 @@ window.GH_TRENDING["2026-12-13"] = {
     "today": 1389,
     "desc": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
     "intro": "可自托管的 WhatsApp CRM 模板：共享收件箱、联系人、销售漏斗、群发、无代码自动化，fork 下来换个牌子就能开张。本周 +1,389，上周 +167，八倍。总 4,596 星却有 7,932 fork——fork 比 star 多一倍多，说明大家是拿去改而不是拿去收藏。",
-    "tag": "自托管 CRM"
+    "tag": "自托管 CRM",
+    "img": "assets/img/2026-12-13/ArnasDon__wacrm.jpg",
+    "imgW": 1024,
+    "imgH": 341
    }
   ],
   "note": "这一周的周榜换了一代人。全球周榜从 13 条涨到 17 条，总量 52,132 → 79,295（+52%），但上周那批「技能包」几乎全退了：superpowers、last30days-skill、diagram-design、autoclip、stitch-skills、app-store-compliance、formal-math、heretic、qm、plugins 十条一起滚出窗口，13 条里只剩 orca、awesome-design-md、openui 三条。接手的是三类东西：本地推理引擎（Strata +9,798、magnitude +8,325、basalt +3,362、unsloth +2,659、omlx +1,245）、安全与治理（Decepticon +3,784、context-mode +2,655、infisical +2,254）、以及企业自托管（openworker +2,656、wacrm +1,389）。涨幅最夸张的是 omlx：上周周榜 +81，本周 +1,245，十五倍；unsloth 十四倍，wacrm 八倍。orca 依旧是最大的一块，+19,818 占全榜 25%。中文周榜反而更「硬」：条数仍是 21，总量 5,078 → 9,400（+85%），而这 85% 里有 4,248 是 LangBot 一条空降带来的——它上周还不在周榜上。把 LangBot 拿掉是 5,152，与上周几乎持平（+1.5%）；HelloGitHub 从 +1,504 到 +1,655，继续证明月刊仓库不跟热点走。"
